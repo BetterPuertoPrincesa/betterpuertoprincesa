@@ -1,65 +1,64 @@
-# How to Set Up a Business Partnership
+# Apply for Barangay Clearance and Mayor's Business Permit — Puerto Princesa City
 
-## Step 1: Register with SEC
+Use this guide to get a **Mayor's Permit** for a new business in Puerto Princesa City.
 
-**Prepare documents:**
+---
 
-- Partnership name (check via [SEC eSPARC](https://espac.sec.gov.ph/))
-- Notarized Articles of Partnership
-- IDs/TINs of partners, office address, capital structure
+## Barangay Business Clearance
 
-**File online** through [SEC eSPARC](https://espac.sec.gov.ph/) and pay fees.
+Get it at the **barangay hall where your business will operate**.
 
-**Output:** SEC Certificate of Recording + Approved Business Name
+> Note: The Citizen's Charter list for a new Mayor's Permit (below) does not include the barangay clearance, but other city transactions, such as zoning-related applications, ask for it. Confirm with the Business Permits and Licensing Office before you file.
 
-## Step 2: Apply for Business Permit
+---
 
-Go to the **Puerto Princesa City BPLO** (Business Permit and Licensing Office) through the **Business One-Stop Shop (BOSS)**.
+## Requirements Before Filing
 
-**Requirements:**
+| Requirement                     | Where to get it                                                                                                                     |
+| ------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Unified Application Form        | Business Permits and Licensing Office, or download from [puertoprincesa.ph](https://puertoprincesa.ph/)                             |
+| Proof of business registration  | **DTI** (sole proprietorship), **SEC** ([eSPARC](https://esparc.sec.gov.ph/), corporation or partnership), or **CDA** (cooperative) |
+| Contract of Lease (if you rent) | Your lessor                                                                                                                         |
+| Occupancy Permit                | Office of the Building Official                                                                                                     |
 
-- Unified Application Form
-- SEC Certificate of Registration + Articles of Partnership
-- Occupancy Permit (if owner) OR Lease Contract (if renting)
-- Community Tax Certificate (CTC)
+---
 
-Apply in person at City Hall, or online through **New Business Application** on the city's [Filipizen page](https://www.filipizen.com/partners/palawan_puertoprincesa). For questions, call the BPLO at (048) 717-8008.
+## Post Requirements
 
-> Note: Inspections may include zoning, sanitary, and fire safety checks.
+| Requirement                               | Where to get it                                                           |
+| ----------------------------------------- | ------------------------------------------------------------------------- |
+| Sanitary Permit / Health Card             | City Health Office (Sanitary Division), 2nd Floor, Old City Hall Building |
+| CCTV Clearance                            | CCTV Office, 1st Floor, Old City Hall Building                            |
+| Real Property Tax Clearance               | Land Tax Division, City Treasurer's Office                                |
+| Fire Safety Inspection Certificate (FSIC) | Bureau of Fire Protection                                                 |
+| SSS Clearance                             | SSS, San Pedro                                                            |
+| PhilHealth Clearance                      | PhilHealth Office, San Jose                                               |
+| Pag-IBIG Clearance                        | Pag-IBIG Office, NCCC Mall                                                |
 
-## Step 3: Register with BIR
+Your business category may need other documents.
 
-File at the **BIR Revenue District Office (RDO)** where your office is located.
+---
 
-- Fill out [BIR Form 1903](https://www.bir.gov.ph/images/1903%20Jan%202024.pdf)
-- Submit SEC Certificate + Articles of Partnership + valid IDs
-- Pay registration fee + Documentary Stamp Tax (DST)
+## Steps
 
-**Within 30 days of receiving BIR Certificate:**
+1. **Submit your requirements.** The office checks them, checks your business against the negative list, and assesses your fees.
+2. **Pay the taxes, fees and charges** at the City Treasurer's Office and keep the official receipt.
+3. **Claim your Mayor's Permit.**
 
-- Apply for Authority to Print Receipts (Form 1906) OR enroll in e-invoicing
-- Register your Books of Accounts
+**Total processing time:** 3 days.
 
-## Step 4: Register as Employer (if hiring)
+**Fees:** Based on City Ordinance No. 794 (Revised Revenue Code of the City of Puerto Princesa, Series of 2016).
 
-Enroll with:
+---
 
-- [SSS](https://www.sss.gov.ph/)
-- [PhilHealth](https://www.philhealth.gov.ph/)
-- [Pag-IBIG](https://www.pagibigfund.gov.ph/)
+## Apply Online
 
-## Process Flow
+Use **New Business Application** on the city's [Filipizen page](https://www.filipizen.com/partners/palawan_puertoprincesa).
 
-1. SEC name check + register via [SEC eSPARC](https://espac.sec.gov.ph/)
-2. Secure Barangay Certification + site/lease documents
-3. Apply for Business Permit via [Puerto Princesa BOSS](https://puertoprincesa.ph/)
-4. File BIR Form 1903 → apply ATP → register books
+---
 
-## Document Checklist
+## Need Help?
 
-- [ ] SEC Articles of Partnership + SEC Certificate
-- [ ] Lease Contract OR Occupancy/Building docs
-- [ ] Puerto Princesa BPLO Unified Application Form + CTC
-- [ ] BIR Form 1903, IDs, ATP/Books
+Business Permits and Licensing Office (BPLO): (048) 717-8008
 
-With these steps, your partnership in Puerto Princesa City will be fully compliant and ready to operate!
+Source: [City Government of Puerto Princesa Citizen's Charter, March 2025, 1st Edition](https://puertoprincesa.ph/citizens-charter/)

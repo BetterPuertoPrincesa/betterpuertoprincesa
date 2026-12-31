@@ -1,3 +1,34 @@
+## [1.19.0](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/compare/v1.18.0...v1.19.0) (2026-12-31)
+
+### Features
+
+- **news:** add November and December 2026 city stories ([#71](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/issues/71)) ([e73d278](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/commit/e73d27890cf9778bb83615032a9a77ea2255ca32))
+
+## [1.18.0](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/compare/v1.17.0...v1.18.0) (2026-11-08)
+
+### Features
+
+- **services:** rework services page and home services list ([#70](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/issues/70)) ([d226c52](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/commit/d226c525b5f0b142aed527a1fef3b66c147c6181))
+
+## [1.17.0](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/compare/v1.16.0...v1.17.0) (2026-11-08)
+
+### Features
+
+- **nav:** replace News with Blog in the top navigation ([#69](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/issues/69)) ([59d9b16](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/commit/59d9b168a2407edf791c097f3663a2285cbd5877))
+
+## [1.16.0](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/compare/v1.15.0...v1.16.0) (2026-11-08)
+
+### Features
+
+- **services:** group service categories into general groups ([#68](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/issues/68)) ([fb595e3](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/commit/fb595e39c999adde12fbfdfe04b8b259c147bfcf)), closes [services#family](https://github.com/BetterPuertoPrincesa/services/issues/family)
+
+## [1.15.0](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/compare/v1.14.0...v1.15.0) (2026-11-08)
+
+### Features
+
+- **nav:** move Mining Watch to the footer only ([#67](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/issues/67)) ([8ce456b](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/commit/8ce456b2cae5bd43f0777b4714777a4d798430d5))
+- **news:** frame news as outside sources and link the blog ([#66](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/issues/66)) ([af57d41](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/commit/af57d41f186ebb909ffffe8254d9d43de316518b))
+
 ## [1.14.0](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/compare/v1.13.1...v1.14.0) (2026-11-02)
 
 ### Features
