@@ -1,3 +1,9 @@
+## [1.19.0](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/compare/v1.18.0...v1.19.0) (2026-12-31)
+
+### Features
+
+- **news:** add November and December 2026 city stories ([#71](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/issues/71)) ([e73d278](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/commit/e73d27890cf9778bb83615032a9a77ea2255ca32))
+
 ## [1.18.0](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/compare/v1.17.0...v1.18.0) (2026-11-08)
 
 ### Features
