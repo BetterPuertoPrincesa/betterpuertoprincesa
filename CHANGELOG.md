@@ -1,3 +1,9 @@
+## [1.20.0](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/compare/v1.19.1...v1.20.0) (2026-12-31)
+
+### Features
+
+- **home:** add 3D balayong hero, statue model and New Year greeting ([#73](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/issues/73)) ([b3265de](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/commit/b3265de4595276087cc4a1363afb12e86f49d34b))
+
 ## [1.19.1](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/compare/v1.19.0...v1.19.1) (2026-12-31)
 
 ### Bug Fixes
