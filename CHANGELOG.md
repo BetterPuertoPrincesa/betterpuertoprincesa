@@ -1,3 +1,9 @@
+## [1.19.1](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/compare/v1.19.0...v1.19.1) (2026-12-31)
+
+### Bug Fixes
+
+- **content:** replace partnership guide with mayor's permit steps ([#72](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/issues/72)) ([8c1d183](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/commit/8c1d183ebe232c510fc124ce2aebc5006ae9a93f))
+
 ## [1.19.0](https://github.com/BetterPuertoPrincesa/betterpuertoprincesa/compare/v1.18.0...v1.19.0) (2026-12-31)
 
 ### Features
