@@ -5,6 +5,14 @@
     "browseServices": "Look up a service",
     "hotlinesLabel": "In an emergency, call"
   },
+  "newYear": {
+    "title": "Happy New Year, Puerto Princesa!",
+    "message": "Thank you for spending 2026 with us. To everyone who keeps this city going, from the market stalls and the fishing boats to the classrooms, clinics and city offices: salamat.",
+    "hope": "May 2027 bring safer streets, fairer chances and public services that are easy to reach. May we look out for one another, ask good questions and keep building, little by little, a city that works for everyone.",
+    "signature": "From the volunteers of BetterPuertoPrincesa",
+    "cta": "Here's to a better 2027",
+    "close": "Close"
+  },
   "landmark": {
     "title": "Ang Prinsesa ng Baybay",
     "subtitle": "The story behind the statue on the Puerto Princesa Baywalk.",
@@ -24,6 +32,10 @@
       "Both original designers reportedly felt the finished sculpture strayed from their concept of a princess watching the sunset with birds in the background."
     ],
     "figureCaption": "Fiberglass, by Ronel F. Roces. Unveiled December 7, 2007.",
+    "photoCaption": "The statue on the Baywalk. Photo:",
+    "modelCaption": "A 3D interpretation made with AI, not a scan of the statue. Drag or use the arrow keys to turn it.",
+    "modelLabel": "3D model of the Prinsesa ng Baybay. Use the left and right arrow keys to turn it.",
+    "modelUnavailable": "The 3D model cannot be shown on this device.",
     "locationHeading": "Where to find it",
     "locationBody": "At the east end of the Puerto Princesa Baywalk, facing the bay.",
     "mapLabel": "Location of the Prinsesa ng Baybay statue",
@@ -78,6 +90,13 @@
     "viewAll": "See every office"
   },
   "document": {
+    "summary": {
+      "time": "Processing time",
+      "when": "When to file",
+      "fees": "Fees",
+      "office": "Office",
+      "phone": "Phone"
+    },
     "loading": "Loading the page…",
     "notFoundTitle": "We couldn't find that page",
     "notFoundDescription": "This page doesn't exist or has moved.",
@@ -198,6 +217,7 @@
     "suggestFix": "Suggest a fix on GitHub"
   },
   "navbar": {
+    "emergency": "Emergency hotlines",
     "home": "Home",
     "government": "Government",
     "services": "Services",

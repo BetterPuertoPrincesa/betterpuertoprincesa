@@ -1,3 +1,10 @@
+---
+time: 3 days
+fees: City Ordinance No. 794
+office: Business Permits and Licensing Office
+phone: (048) 717-8008
+---
+
 # Apply for Barangay Clearance and Mayor's Business Permit — Puerto Princesa City
 
 Use this guide to get a **Mayor's Permit** for a new business in Puerto Princesa City.

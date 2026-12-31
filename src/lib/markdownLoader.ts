@@ -6,6 +6,20 @@ export interface MarkdownContent {
   content: string;
   title?: string;
   description?: string;
+  summary: [key: string, value: string][];
+}
+
+// An optional block of `key: value` lines between `---` fences at the very
+// top of a guide: its key facts.
+function splitSummary(raw: string) {
+  const match = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n+/);
+  const summary: MarkdownContent['summary'] = match
+    ? match[1].split(/\r?\n/).map(line => {
+        const colon = line.indexOf(':');
+        return [line.slice(0, colon).trim(), line.slice(colon + 1).trim()];
+      })
+    : [];
+  return { content: match ? raw.slice(match[0].length) : raw, summary };
 }
 
 /**
@@ -25,7 +39,7 @@ export async function loadMarkdownContent(
     const module = await import(
       `../../content/${dir}/${categorySlug}/${documentSlug}.md?raw`
     );
-    const content: string = module.default;
+    const { content, summary } = splitSummary(module.default);
 
     const titleMatch = content.match(/^#\s+(.+)$/m);
     const title = titleMatch ? titleMatch[1] : undefined;
@@ -35,7 +49,7 @@ export async function loadMarkdownContent(
       ? descriptionMatch[1].replace(/^>\s*/, '').trim()
       : undefined;
 
-    return { content, title, description };
+    return { content, title, description, summary };
   } catch (error) {
     console.error(
       `Failed to load markdown content for document: ${documentSlug}`,

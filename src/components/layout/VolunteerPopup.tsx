@@ -10,6 +10,7 @@ import {
   X,
 } from 'lucide-react';
 import BalayongBranch from '../ui/BalayongBranch';
+import { isNewYearGreetingDue } from '../../lib/newYear';
 
 // Call for volunteers, shown once per browser shortly after the first page
 // load (same behavior as betteraborlan.org's popup). Dismissing it, by any
@@ -48,6 +49,8 @@ export default function VolunteerPopup() {
   }, []);
 
   useEffect(() => {
+    // One popup at a time: the New Year greeting goes first.
+    if (isNewYearGreetingDue()) return;
     try {
       if (localStorage.getItem(STORAGE_KEY)) return;
     } catch {

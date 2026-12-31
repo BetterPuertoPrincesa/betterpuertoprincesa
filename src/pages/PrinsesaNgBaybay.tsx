@@ -1,15 +1,24 @@
+import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { MapPin } from 'lucide-react';
 import SEO from '../components/SEO';
 import Section from '../components/ui/Section';
 import { Heading } from '../components/ui/Heading';
 import PageHeader from '../components/ui/PageHeader';
+import StatueViewer from '../components/hero/StatueViewer';
 import { LandmarkMap } from '../components/map/LazyMaps';
 
 // East end of the Baywalk footway (OSM way 1044151898); matches the
 // statue's Google Maps pin and an unnamed historic=memorial node there.
 const STATUE_LOCATION: [number, number] = [118.734173, 9.744341];
 const GOOGLE_MAPS_URL = `https://www.google.com/maps?q=${STATUE_LOCATION[1]},${STATUE_LOCATION[0]}`;
+
+// Cropped from I.R. Arenas's photo. The blog marks its photos as copyright, so
+// ask for permission before publishing. The panel hides if the file is removed.
+const PHOTO_URL = '/prinsesa-ng-baybay-photo.jpg';
+const PHOTO_SOURCE =
+  'https://visualtalesblog.wordpress.com/2016/07/23/post-139a/';
+const FRAME = 'h-[26rem] rounded-xl';
 
 // Text sourced from:
 // - Palawanderer, "Ang Prinsesa ng Baybay: The Story Behind It"
@@ -27,6 +36,7 @@ const SOURCES = [
 
 export default function PrinsesaNgBaybay() {
   const { t } = useTranslation('common');
+  const [hasPhoto, setHasPhoto] = useState(true);
   const history = t('landmark.history', { returnObjects: true }) as string[];
   const trivia = t('landmark.trivia', { returnObjects: true }) as string[];
 
@@ -48,48 +58,83 @@ export default function PrinsesaNgBaybay() {
         />
 
         <Section>
-          <div className="grid gap-12 lg:grid-cols-[1fr_20rem] lg:gap-16">
-            <div className="max-w-prose space-y-10">
-              <div>
-                <Heading level={2}>{t('landmark.historyHeading')}</Heading>
-                <div className="mt-4 space-y-4 text-lg leading-relaxed text-gray-700">
-                  {Array.isArray(history) &&
-                    history.map((p, i) => <p key={i}>{p}</p>)}
-                </div>
-              </div>
-
-              <div>
-                <Heading level={2}>{t('landmark.triviaHeading')}</Heading>
-                <ul className="mt-4 space-y-3">
-                  {Array.isArray(trivia) &&
-                    trivia.map((fact, i) => (
-                      <li key={i} className="flex gap-3 text-gray-700">
-                        <span
-                          className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-balayong-400"
-                          aria-hidden="true"
-                        />
-                        <span className="leading-relaxed">{fact}</span>
-                      </li>
-                    ))}
-                </ul>
-              </div>
-            </div>
-
-            {/* The statue on its own patch of shore: bay-blue ground so the
-                white statue stands out, deeper bay band below. */}
-            <figure className="order-first lg:order-none lg:sticky lg:top-36 lg:self-start">
-              <div className="overflow-hidden rounded-xl bg-primary-600">
+          {/* The statue three ways, on bay-blue ground so white stands out. */}
+          <div
+            className={`grid gap-8 ${hasPhoto ? 'md:grid-cols-3' : 'mx-auto max-w-3xl md:grid-cols-2'}`}
+          >
+            {hasPhoto && (
+              <figure>
+                <img
+                  src={PHOTO_URL}
+                  alt={t('landmark.photoCaption')}
+                  onError={() => setHasPhoto(false)}
+                  className={`${FRAME} w-full object-cover`}
+                />
+                <figcaption className="mt-3 text-sm text-gray-600">
+                  {t('landmark.photoCaption')}{' '}
+                  <a
+                    href={PHOTO_SOURCE}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline hover:text-primary-700"
+                  >
+                    I.R. Arenas, Visual Tales
+                  </a>
+                </figcaption>
+              </figure>
+            )}
+            <figure>
+              <div
+                className={`${FRAME} flex items-end justify-center overflow-hidden bg-primary-600`}
+              >
                 <img
                   src="/prinsesa-ng-baybay.svg"
                   alt={t('landmark.title')}
-                  className="mx-auto h-80 w-auto pt-8 lg:h-[26rem]"
+                  className="h-[92%] w-auto"
                 />
-                <div className="h-6 bg-primary-800" />
               </div>
               <figcaption className="mt-3 text-sm text-gray-600">
                 {t('landmark.figureCaption')}
               </figcaption>
             </figure>
+            <figure>
+              <StatueViewer
+                label={t('landmark.modelLabel')}
+                unavailable={t('landmark.modelUnavailable')}
+                className={`${FRAME} overflow-hidden bg-primary-600`}
+              />
+              <figcaption className="mt-3 text-sm text-gray-600">
+                {t('landmark.modelCaption')}
+              </figcaption>
+            </figure>
+          </div>
+        </Section>
+
+        <Section className="pt-0">
+          <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
+            <div>
+              <Heading level={2}>{t('landmark.historyHeading')}</Heading>
+              <div className="mt-4 space-y-4 text-lg leading-relaxed text-gray-700">
+                {Array.isArray(history) &&
+                  history.map((p, i) => <p key={i}>{p}</p>)}
+              </div>
+            </div>
+
+            <div>
+              <Heading level={2}>{t('landmark.triviaHeading')}</Heading>
+              <ul className="mt-4 space-y-3">
+                {Array.isArray(trivia) &&
+                  trivia.map((fact, i) => (
+                    <li key={i} className="flex gap-3 text-gray-700">
+                      <span
+                        className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-balayong-400"
+                        aria-hidden="true"
+                      />
+                      <span className="leading-relaxed">{fact}</span>
+                    </li>
+                  ))}
+              </ul>
+            </div>
           </div>
         </Section>
 

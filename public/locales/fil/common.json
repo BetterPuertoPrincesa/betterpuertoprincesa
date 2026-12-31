@@ -5,6 +5,14 @@
     "browseServices": "Maghanap ng serbisyo",
     "hotlinesLabel": "Sa oras ng emergency, tumawag sa"
   },
+  "newYear": {
+    "title": "Manigong Bagong Taon, Puerto Princesa!",
+    "message": "Salamat sa pagsama sa amin ngayong 2026. Sa lahat ng nagpapaandar ng ating lungsod, mula sa palengke at mga bangkang pangisda hanggang sa mga silid-aralan, klinika at tanggapan ng lungsod: salamat.",
+    "hope": "Nawa'y magdala ang 2027 ng mas ligtas na lansangan, mas patas na pagkakataon at mga serbisyong publiko na madaling maabot. Nawa'y magmalasakit tayo sa isa't isa, magtanong nang tama at patuloy na buuin, paunti-unti, ang isang lungsod na gumagana para sa lahat.",
+    "signature": "Mula sa mga boluntaryo ng BetterPuertoPrincesa",
+    "cta": "Para sa mas mabuting 2027",
+    "close": "Isara"
+  },
   "landmark": {
     "title": "Ang Prinsesa ng Baybay",
     "subtitle": "Ang kwento sa likod ng estatwa sa Puerto Princesa Baywalk.",
@@ -24,6 +32,10 @@
       "Ayon sa mga ulat, kapwa naramdaman ng dalawang orihinal na nagdisenyo na lumayo ang natapos na eskultura sa kanilang konsepto ng isang prinsesang nanonood ng paglubog ng araw habang may mga ibon sa likuran."
     ],
     "figureCaption": "Fiberglass, gawa ni Ronel F. Roces. Pinasinayaan noong Disyembre 7, 2007.",
+    "photoCaption": "Ang rebulto sa Baywalk. Larawan:",
+    "modelCaption": "3D na interpretasyong gawa sa tulong ng AI, hindi scan ng rebulto. I-drag o gamitin ang mga arrow key para paikutin.",
+    "modelLabel": "3D na modelo ng Prinsesa ng Baybay. Gamitin ang kaliwa at kanang arrow key para paikutin.",
+    "modelUnavailable": "Hindi maipakita ang 3D na modelo sa device na ito.",
     "locationHeading": "Saan ito makikita",
     "locationBody": "Sa silangang dulo ng Puerto Princesa Baywalk, nakaharap sa baybayin.",
     "mapLabel": "Lokasyon ng estatwang Prinsesa ng Baybay",
@@ -45,6 +57,13 @@
     "viewAll": "Tingnan ang lahat ng tanggapan"
   },
   "document": {
+    "summary": {
+      "time": "Tagal ng proseso",
+      "when": "Kailan mag-file",
+      "fees": "Bayarin",
+      "office": "Opisina",
+      "phone": "Telepono"
+    },
     "loading": "Binubuksan ang pahina…",
     "notFoundTitle": "Hindi namin makita ang pahinang iyan",
     "notFoundDescription": "Wala ang pahinang ito o nailipat na.",
@@ -147,6 +166,7 @@
     "suggestFix": "Magmungkahi ng pagwawasto sa GitHub"
   },
   "navbar": {
+    "emergency": "Mga emergency hotline",
     "home": "Tahanan",
     "government": "Pamahalaan",
     "services": "Mga Serbisyo",

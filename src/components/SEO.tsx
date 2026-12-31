@@ -25,7 +25,9 @@ export default function SEO({
   const defaultKeywords =
     'government, local government, services, public services, civic services, Puerto Princesa, Palawan';
 
-  const fullTitle = title ? `${title} | ${SITE_NAME}` : defaultTitle;
+  // Guide headings already end in the city name; do not say it twice.
+  const shortTitle = title?.replace(` — ${SITE_NAME}`, '');
+  const fullTitle = shortTitle ? `${shortTitle} | ${SITE_NAME}` : defaultTitle;
   const fullDescription = description || defaultDescription;
   const fullKeywords = keywords || defaultKeywords;
   const fullUrl = url || SITE_URL;
