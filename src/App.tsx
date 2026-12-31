@@ -4,6 +4,7 @@ import Navbar from './components/layout/Navbar';
 import InfoBar from './components/layout/InfoBar';
 import Footer from './components/layout/Footer';
 import VolunteerPopup from './components/layout/VolunteerPopup';
+import NewYearPopup from './components/layout/NewYearPopup';
 import Home from './pages/Home';
 import ScrollToTop from './components/ui/ScrollToTop';
 import Services from './pages/Services';
@@ -95,6 +96,7 @@ function App() {
             </Routes>
             <Footer />
             <VolunteerPopup />
+            <NewYearPopup />
           </div>
         </NuqsAdapter>
       </Router>

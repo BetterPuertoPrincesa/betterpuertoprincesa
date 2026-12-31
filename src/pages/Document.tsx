@@ -288,6 +288,18 @@ export default function Document({
             )}
           </button>
         </div>
+        {markdownContent.summary.length > 0 && (
+          <dl className="mb-4 grid gap-4 rounded-xl border border-balayong-200 bg-balayong-50 p-5 sm:grid-cols-2 lg:grid-cols-4">
+            {markdownContent.summary.map(([key, value]) => (
+              <div key={key}>
+                <dt className="text-xs font-semibold text-gray-600">
+                  {t(`document.summary.${key}`)}
+                </dt>
+                <dd className="mt-1 font-bold text-gray-900">{value}</dd>
+              </div>
+            ))}
+          </dl>
+        )}
         <Card className="mb-8 markdown-content">
           <CardHeader>
             {markdownContent.description && (

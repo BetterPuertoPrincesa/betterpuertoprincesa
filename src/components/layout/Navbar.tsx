@@ -12,12 +12,9 @@ import type { LanguageType, NavigationItem } from '../../types/index';
 import { Link, useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { LANGUAGES } from '../../i18n/languages';
-import { hotlines } from '../../data/hotlines';
-import { Ticker } from '../ui/Ticker';
 import { cn, isExternal, searchShortcutLabel } from '../../lib/utils';
 import SearchModal from '../search/SearchModal';
 
-const HOTLINE_ITEMS = hotlines.map(h => `${h.label}: ${h.number}`);
 const REPO_URL = 'https://github.com/BetterPuertoPrincesa/betterpuertoprincesa';
 
 function LanguageToggle({
@@ -148,6 +145,22 @@ const Navbar: React.FC = () => {
   const { t, i18n } = useTranslation('common');
   const { pathname } = useLocation();
 
+  // The home hero has its own search box, so the header one stays out of the
+  // way until that box has scrolled off.
+  const [heroSearchShown, setHeroSearchShown] = useState(false);
+  useEffect(() => {
+    const target = document.querySelector('[data-hero-search]');
+    if (!target) {
+      setHeroSearchShown(false);
+      return;
+    }
+    const observer = new IntersectionObserver(([entry]) =>
+      setHeroSearchShown(entry.isIntersecting)
+    );
+    observer.observe(target);
+    return () => observer.disconnect();
+  }, [pathname]);
+
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && e.key === 'k') {
@@ -186,21 +199,21 @@ const Navbar: React.FC = () => {
       <div className="bg-primary-800 text-primary-100">
         <div className="container mx-auto flex h-11 items-center justify-between gap-2 lg:gap-4 px-4">
           <div className="flex items-center gap-2 lg:gap-3 shrink-0">
-            <a
-              href="tel:911"
-              className="flex min-w-0 items-center gap-1.5 text-xs font-bold text-white hover:text-balayong-200"
-              aria-label="Emergency hotlines"
+            <Link
+              to="/hotlines"
+              className="flex items-center gap-1.5 text-xs font-bold text-white hover:text-balayong-200"
             >
               <Phone className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-              <Ticker
-                items={HOTLINE_ITEMS}
-                className="max-w-[130px] sm:max-w-[180px] truncate"
-              />
-            </a>
+              <span>911 · {t('navbar.emergency')}</span>
+            </Link>
           </div>
 
           {/* Quick-Search Bar in Top Bar: Spacious, centered, zero main nav collision */}
-          <div className="hidden md:flex flex-1 justify-center max-w-xs lg:max-w-md px-2">
+          <div
+            className={`hidden md:flex flex-1 justify-center max-w-xs lg:max-w-md px-2 ${
+              heroSearchShown ? 'invisible' : ''
+            }`}
+          >
             <button
               type="button"
               onClick={() => setSearchOpen(true)}

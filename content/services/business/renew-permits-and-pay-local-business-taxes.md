@@ -1,3 +1,11 @@
+---
+when: First 20 days of January
+time: 3 days
+fees: City Ordinance No. 794
+office: Business Permits and Licensing Office
+phone: (048) 717-8008
+---
+
 # Renew Permits and Pay Local Business Taxes — Puerto Princesa City
 
 Use this guide to renew your **Mayor's/Business Permit** and **Local Business Taxes (LBT)** with the City Government.

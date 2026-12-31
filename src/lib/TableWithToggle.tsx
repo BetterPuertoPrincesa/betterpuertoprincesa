@@ -113,8 +113,6 @@ export const TableWithToggle = ({
 
   // Extract table data for list view
   const tableData = useMemo(() => {
-    if (viewMode === 'table') return null;
-
     const rows: Array<Record<string, string>> = [];
     const headers: string[] = [];
 
@@ -200,17 +198,21 @@ export const TableWithToggle = ({
     });
 
     return { headers, rows: mappedRows };
-  }, [children, viewMode]);
+  }, [children]);
 
   return (
     <div className="-mx-4 sm:mx-0 mb-6">
       {/* View Toggle Buttons */}
-      <div className="flex justify-end mb-4 gap-2 px-4 sm:px-0">
+      <div
+        className={`justify-end mb-4 gap-2 px-4 sm:px-0 ${
+          isMobile || tableData.rows.length > 5 ? 'flex' : 'hidden'
+        }`}
+      >
         <button
           onClick={() => setViewMode('table')}
           className={`px-3 py-2 text-sm font-medium rounded-md transition-colors flex items-center gap-2 ${
             viewMode === 'table'
-              ? 'bg-blue-600 text-white'
+              ? 'bg-primary-700 text-white'
               : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
           }`}
         >
@@ -221,7 +223,7 @@ export const TableWithToggle = ({
           onClick={() => setViewMode('list')}
           className={`px-3 py-2 text-sm font-medium rounded-md transition-colors flex items-center gap-2 ${
             viewMode === 'list'
-              ? 'bg-blue-600 text-white'
+              ? 'bg-primary-700 text-white'
               : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
           }`}
         >
@@ -246,7 +248,7 @@ export const TableWithToggle = ({
         </div>
       ) : (
         <div className="space-y-4 px-4 sm:px-0">
-          {tableData?.rows && tableData.rows.length > 0 ? (
+          {tableData.rows && tableData.rows.length > 0 ? (
             tableData.rows.map((row, index) => (
               <div
                 key={index}
@@ -276,7 +278,7 @@ export const TableWithToggle = ({
                 <br />
                 Headers: {JSON.stringify(tableData?.headers || [])}
                 <br />
-                Rows: {JSON.stringify(tableData?.rows || [])}
+                Rows: {JSON.stringify(tableData.rows || [])}
                 <br />
                 Children type: {typeof children}
                 <br />
